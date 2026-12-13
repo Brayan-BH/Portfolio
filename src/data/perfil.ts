@@ -59,10 +59,10 @@ export const proyectos: Proyecto[] = [
   {
     id: "hub",
     nombre: "Ancosur Hub",
-    tipo: "App móvil para asesores de ventas",
+    tipo: "Proyecto personal · app móvil",
     anio: "2026",
     resumen:
-      "El maletín del asesor: cotiza lotes, muestra planos y registra visitas sin señal, y sincroniza con el CRM cuando vuelve la red.",
+      "Prototipo propio de una app para asesores de ventas inmobiliarias: cotiza lotes, muestra planos y registra visitas sin señal, y sincroniza cuando vuelve la red.",
     puntos: [
       "Funciona sin conexión: todo se lee del almacén local y los cambios se suben en cola.",
       "Plano interactivo de lotes, cotizador, agenda y seguimiento de leads.",
@@ -75,7 +75,7 @@ export const proyectos: Proyecto[] = [
       { src: "/proyectos/hub-04_plano.webp", alt: "Plano interactivo de lotes con estados por color" },
       { src: "/proyectos/hub-10_leads.webp", alt: "Lista de leads con datos de ejemplo" },
     ],
-    nota: "Capturas del modo demo, con datos de ejemplo.",
+    nota: "Proyecto personal, aún no publicado. Capturas del modo demo, con datos de ejemplo.",
     destacado: true,
   },
   {
@@ -91,9 +91,9 @@ export const proyectos: Proyecto[] = [
       "Roles y permisos administrables desde la interfaz.",
     ],
     stack: ["Go", "Gin", "GORM", "Next.js", "MySQL"],
-    vista: "portada",
-    sigla: "CRM",
-    nota: "Sistema interno: sin capturas públicas.",
+    vista: "web",
+    capturas: [{ src: "/proyectos/crm-acceso.webp", alt: "Pantalla de acceso del CRM de Ancosur", ancho: 1200, alto: 750 }],
+    nota: "Pantalla de acceso; el resto del sistema es interno.",
     destacado: true,
   },
   {
@@ -156,8 +156,9 @@ export const proyectos: Proyecto[] = [
       "App móvil del Colegio San Juan Bosco y de la Academia San Fernando, junto con sus páginas web.",
     puntos: ["Apps móviles para el colegio y la academia.", "Páginas web institucionales."],
     stack: ["Flutter", "Dart", "HTML", "CSS"],
-    vista: "portada",
-    sigla: "SJB",
+    vista: "web",
+    capturas: [{ src: "/proyectos/sjb-web.webp", alt: "Web del Colegio San Juan Bosco con el banner de Bosco APP", ancho: 1200, alto: 538 }],
+    enlace: { texto: "Ver sitio", url: "https://sanjuanbosco.edu.pe" },
   },
   {
     id: "capital",
@@ -192,7 +193,7 @@ export const experiencia: { empresa: string; cargo: string; periodo: string; det
     cargo: "Desarrollador Fullstack",
     periodo: "Jun. 2026 – Actualidad",
     detalle:
-      "ERP multiempresa y CRM del grupo con Go, PostgreSQL y Next.js; integración de IA y app móvil interna en Flutter.",
+      "ERP multiempresa y CRM del grupo con Go, PostgreSQL y Next.js, e integración de IA.",
   },
   {
     empresa: "Colegio San Juan Bosco",
