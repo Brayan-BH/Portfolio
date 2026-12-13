@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-fondo: #0a0e13;
+  --color-panel: #111821;
+  --color-borde: #1e2a37;
+  --color-texto: #e6edf3;
+  --color-suave: #93a4b5;
+  --color-acento: #4fd1c5;
+  --color-acento-2: #7aa2f7;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--color-fondo);
+  color: var(--color-texto);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-acento) 35%, transparent);
+}
+
+/* Cuadrícula tenue de fondo para el encabezado y las portadas. */
+.cuadricula {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
