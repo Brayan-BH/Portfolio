@@ -14,10 +14,10 @@ export function Navegacion() {
         <a href="#inicio" className="font-mono text-sm font-semibold tracking-tight">
           <span className="text-acento">&lt;</span>brayan<span className="text-acento">/&gt;</span>
         </a>
-        <ul className="flex items-center gap-1 overflow-x-auto text-sm text-suave sm:gap-2">
+        <ul className="flex items-center gap-1 text-sm text-suave sm:gap-2">
           {enlaces.map((e) => (
             <li key={e.href} className={e.href === "#stack" || e.href === "#experiencia" ? "hidden sm:block" : ""}>
-              <a href={e.href} className="rounded-md px-2.5 py-1.5 transition-colors hover:bg-panel hover:text-texto">
+              <a href={e.href} className="block rounded-md px-2.5 py-1.5 transition-colors hover:bg-panel hover:text-texto">
                 {e.texto}
               </a>
             </li>
@@ -26,7 +26,7 @@ export function Navegacion() {
             <a
               href={perfil.cv}
               download
-              className="ml-1 rounded-md border border-acento/50 px-2.5 py-1.5 font-medium text-acento transition-colors hover:bg-acento/10"
+              className="ml-1 block rounded-md border border-acento/50 px-3 py-1.5 font-medium text-acento transition-colors hover:bg-acento/10"
             >
               CV
             </a>
